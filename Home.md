@@ -2,8 +2,8 @@
 
 ## control functions
 
-* undo
-* redo
+* open & save
+* undo & redo
 * drag & drop
 
 ## Image Processing
