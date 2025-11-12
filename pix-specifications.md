@@ -13,6 +13,10 @@ Pixelated Input eXtractor
     "compression": {
         "method": "none"
     },
-    "hex_data": "aaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    "hex_data": "aaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "label": {
+        "cat": [22, 44],
+        "dog": [100, 103]
+    }
 }
 ```
