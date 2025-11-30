@@ -8,7 +8,7 @@ Integrating deep learning elements with images.
 
 The future we pursue is training with only pix without any other configuration files.
 
-### Format 1.0
+#### Format 1.0
 
 ```json
 {
@@ -26,3 +26,6 @@ The future we pursue is training with only pix without any other configuration f
     }
 }
 ```
+
+#### (0, 0) Coordinates
+top-left corner
