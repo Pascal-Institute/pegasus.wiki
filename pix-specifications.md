@@ -21,9 +21,11 @@ The future we pursue is training with only pix without any other configuration f
     },
     "hex_data": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
     "label": {
-        "cat": [22, 44],
-        "dog": [100, 103]
-    }
+        "cat": [[22, 44]],
+        "dog": [[100, 103], [1, 1, 2, 2, 3, 3]],
+    },
+    "joint": {
+    },
 }
 ```
 
