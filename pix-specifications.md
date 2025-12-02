@@ -25,7 +25,7 @@ The future we pursue is training with only pix without any other configuration f
         "dog": [[100, 103], [1, 1, 2, 2, 3, 3]],
     },
     "joint": {
-    },
+    }
 }
 ```
 
